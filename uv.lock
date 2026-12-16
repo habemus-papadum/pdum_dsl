@@ -771,16 +771,17 @@ requires-dist = [{ name = "numpy", specifier = ">=2.5.0" }]
 
 [[package]]
 name = "habemus-papadum-ship"
-version = "0.12.1"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "pyyaml" },
+    { name = "tomlkit" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d4/fb/fef1a5294e0fd315638fd8fb421d33c911b238abb3ead1f4603aac0ef630/habemus_papadum_ship-0.12.1.tar.gz", hash = "sha256:29636a6633a2e8155d363ce5e357da8ec40e2a56e91d51674043324e395f4caa", size = 165389, upload-time = "2026-11-10T20:30:04.601Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/95/948df42471b4b55458b2e0a0226ef2a1cbb45c5b308269799635617d501e/habemus_papadum_ship-0.14.0.tar.gz", hash = "sha256:9b52be2d573e753dcb06bde36cc920d9b24bc243b6e2cf59d21966609c1705fe", size = 197345, upload-time = "2026-12-15T18:24:51.11Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/44/09/d4d2a40aa9204be1bc41c3a62c36fd8f5200419a31179744e0a29e009613/habemus_papadum_ship-0.12.1-py3-none-any.whl", hash = "sha256:36760b85274f5057619bdb79e90f369bb97ba9eed38841d07adb19b34c8dd0d9", size = 75833, upload-time = "2026-11-10T20:30:03.462Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/e2/8d95fd312869b61f7ae0939173b56e00eee522534d250a4d11d85d0d4fda/habemus_papadum_ship-0.14.0-py3-none-any.whl", hash = "sha256:708c270077db4b113e68f0f9b81fd2ec55465a57d97358a81192b9b5a58e0b56", size = 93994, upload-time = "2026-12-15T18:24:50.058Z" },
 ]
 
 [[package]]
